@@ -1,0 +1,16 @@
+APP_MASTER_KEY=e2f4b9f3a5c9d9c75aef1934cbe7b1b71f3f3e9e8e6a7d3d4c9b3f5aa07c4f66
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASS=postgres
+DB_NAME=tradehub
+
+PRIVY_APP_ID=cmetgkdnw01odkv0c76lui8yh
+PRIVY_APP_SECRET=3r7ygW6AB532FuauMYmsmNYuzyroAM4E9VAdvQxS24BcchaqNxDNiPuMAZVe3vyD4ohyrijywk3maHHXNLNuvAjA
+PRIVY_ISSUER=privy.io
+
+JWT_ACCESS_SECRET=JWT_ACCESS_SECRET
+JWT_REFRESH_SECRET=JWT_REFRESH_SECRET
+
+BINANCE_BASE_URL=https://testnet.binancefuture.com
+ALLOW_DOMAIN=http://localhost:3000
